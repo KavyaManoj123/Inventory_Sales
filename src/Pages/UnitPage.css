@@ -1,0 +1,55 @@
+.unit-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.unit-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.unit-input {
+  padding: 8px;
+  flex: 1;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.unit-button {
+  padding: 8px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.unit-list-container {
+  margin-top: 20px;
+}
+
+.unit-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.unit-table th,
+.unit-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.unit-table th {
+  background-color: #f2f2f2;
+}
+
+.delete-button {
+  padding: 4px 8px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

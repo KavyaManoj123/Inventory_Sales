@@ -1,0 +1,88 @@
+/* src/Pages/HomePage.css */
+
+.home-container {
+  display: flex;
+  gap:100px;
+  width: 100%;
+  height: 98vh;
+  background-color: #f5f7fa;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar area */
+.home-container > :first-child {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #1f2937;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Main content */
+.home-content {
+  margin-left: 240px;
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Header section */
+.home-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.home-header p {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-top: 6px;
+}
+
+/* Stats section */
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .home-container > :first-child {
+    display: none; /* hide sidebar on mobile */
+  }
+}
